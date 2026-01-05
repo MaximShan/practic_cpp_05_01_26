@@ -1,0 +1,7 @@
+Focal length of objective: 99 mm
+f.l. eyepiecemagnitification
+         1.0             99
+         2.0             50
+         3.0             33
+         4.0             25
+         5.0             20
